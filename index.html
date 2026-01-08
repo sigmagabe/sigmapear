@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>sigmapear</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+
+      /* FULL STRETCH (DISTORTS IMAGE) */
+      background-image: url("peartoe.webp");
+      background-size: 100% 100%;   /* ← THIS IS THE KEY */
+      background-position: center;
+      background-repeat: no-repeat;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .buttons {
+      background: rgba(0, 0, 0, 0.45);
+      padding: 20px;
+      border-radius: 18px;
+    }
+
+    .image-button {
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    .image-button img {
+      width: 280px;
+      height: auto;
+      border-radius: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="buttons">
+    <button class="image-button" onclick="alert('you click button haha so cool!!!!')">
+      <img src="he made trash.webp" alt="Button Image">
+    </button>
+  </div>
+</body>
+</html>
+
